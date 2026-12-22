@@ -35,6 +35,15 @@ const selectedWork = [
     videoId: "Eo97zaraGUM",
     mediaClassName: "project-card__media--video",
   },
+  {
+    title: "Apple inspired SaaS UI Animation",
+    category: "Motion Graphics · DaVinci Resolve Fusion",
+    description: "An Apple-inspired SaaS interface animation created in DaVinci Resolve Fusion.",
+    image: youtubeThumbnail("2zoVxiTGLTU"),
+    href: "https://youtu.be/2zoVxiTGLTU",
+    videoId: "2zoVxiTGLTU",
+    mediaClassName: "project-card__media--video",
+  },
 ];
 
 export default function Home() {
@@ -83,7 +92,7 @@ export default function Home() {
           </div>
           <div className="home-work__grid">
             {selectedWork.map((project, index) => (
-              <div key={project.title} className={index === 1 ? "project-card--offset" : ""} data-reveal={`delay-${index}`}>
+              <div key={project.title} className={index % 2 === 1 ? "project-card--offset" : ""} data-reveal={`delay-${index}`}>
                 <ProjectCard {...project} showDescription={false} />
               </div>
             ))}

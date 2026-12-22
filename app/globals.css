@@ -1043,11 +1043,6 @@ em {
   gap: clamp(3rem, 7vw, 7rem) clamp(1.5rem, 3vw, 3rem);
 }
 
-.home-work__grid > :last-child {
-  grid-column: 1 / -1;
-  max-width: calc(50% - 0.75rem);
-}
-
 .project-card--offset {
   margin-top: 7rem;
 }
@@ -1801,11 +1796,6 @@ iframe {
     align-items: flex-start;
     flex-direction: column;
     gap: 0.5rem;
-  }
-
-  .home-work__grid > :last-child {
-    grid-column: auto;
-    max-width: none;
   }
 
   .project-card--offset {
