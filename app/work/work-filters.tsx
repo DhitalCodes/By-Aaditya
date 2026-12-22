@@ -14,6 +14,7 @@ type Project = {
     | "Editing Skool Assignments"
     | "Personal Projects"
     | "Kalakar"
+    | "Client Work"
     | "Motion Graphics"
     | "Thumbnail Design"
     | "Color Grading";
@@ -23,6 +24,7 @@ const filters = [
   "Editing Skool Assignments",
   "Personal Projects",
   "Kalakar",
+  "Client Work",
   "Motion Graphics",
   "Thumbnail Design",
   "Color Grading",
