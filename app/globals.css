@@ -130,6 +130,10 @@ a {
   margin-inline: auto;
 }
 
+main section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
 .reading-width {
   max-width: var(--content-reading);
 }
@@ -639,6 +643,10 @@ a {
   .media-frame--landscape,
   .project-card__media > img {
     aspect-ratio: 4 / 3;
+  }
+
+  .project-card__media--video > img {
+    aspect-ratio: 16 / 9;
   }
 }
 

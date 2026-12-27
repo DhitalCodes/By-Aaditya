@@ -21,6 +21,7 @@ type Project = {
 };
 
 const filters = [
+  "All work",
   "Editing Skool Assignments",
   "Personal Projects",
   "Kalakar",
@@ -33,7 +34,9 @@ const filters = [
 export function WorkFilters({ projects }: { projects: Project[] }) {
   const [activeFilter, setActiveFilter] = useState<(typeof filters)[number]>(filters[0]);
   const visibleProjects =
-    projects.filter((project) => project.group === activeFilter);
+    activeFilter === "All work"
+      ? projects
+      : projects.filter((project) => project.group === activeFilter);
 
   return (
     <>

@@ -54,6 +54,7 @@ export function ProjectCard({
   const triggerRef = useRef<HTMLButtonElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const isVideo = Boolean(videoId);
+  const mediaModifier = mediaClassName || (isVideo ? "project-card__media--video" : "");
 
   useEffect(() => {
     if (!isOpen) return;
@@ -72,7 +73,7 @@ export function ProjectCard({
   }, [isOpen]);
 
   const media = (
-    <div className={`project-card__media ${mediaClassName}`}>
+    <div className={`project-card__media ${mediaModifier}`}>
       {image ? (
         image.includes("maxresdefault") ? (
           <VideoThumbnail src={image} alt={`${title} project preview`} priority={priority} />

@@ -82,7 +82,7 @@ const projects = [
   {
     title: "Kalakar Video",
     category: "Kalakar · Before and after",
-    description: "A before-and-after edit made for Kalakar, a Nepali creative platform.",
+    description: "A before-and-after edit made for Kalakar, the captioning and clipping tool by Editing Skool.",
     image: youtubeThumbnail("mc7XWnuQk1E"),
     href: "https://youtube.com/shorts/mc7XWnuQk1E",
     videoId: "mc7XWnuQk1E",
