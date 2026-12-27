@@ -99,6 +99,72 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="client-section" id="clients">
+          <div className="site-container">
+            <div className="client-section__heading">
+              <div>
+                <p className="eyebrow">Selected collaboration</p>
+                <h2 className="heading-2">Brands I&apos;ve worked with</h2>
+              </div>
+            </div>
+
+            <div className="client-section__grid">
+              <article className="client-card">
+                <div className="client-card__brand">
+                  <div className="client-card__logo">
+                    <Image
+                      src="/portfolio-assets/images/clients/editing-skool.webp"
+                      alt="Editing Skool logo"
+                      width={240}
+                      height={240}
+                    />
+                  </div>
+                  <div>
+                    <p className="client-card__label">Shared Collective team</p>
+                    <h3>Editing Skool</h3>
+                  </div>
+                </div>
+                <p className="client-card__description">
+                  Collaborated with the Shared Collective team behind Editing
+                  Skool while supporting its Kalakar Nepali page.
+                </p>
+                <span className="client-card__note">Shared team collaboration</span>
+              </article>
+
+              <article className="client-card client-card--featured">
+                <div className="client-card__brand">
+                  <div className="client-card__logo client-card__logo--kalakar">
+                    <Image
+                      src="/portfolio-assets/images/clients/kalakar.png"
+                      alt="Kalakar logo"
+                      width={240}
+                      height={240}
+                    />
+                  </div>
+                  <div>
+                    <p className="client-card__label">Captioning &amp; clipping tool</p>
+                    <h3>Kalakar</h3>
+                  </div>
+                </div>
+                <p className="client-card__description">
+                  Made by Editing Skool. Managed Kalakar&apos;s Nepali social
+                  media channels—creating and editing videos, then publishing
+                  them to Instagram and YouTube.
+                </p>
+                <a
+                  className="client-card__link"
+                  href="https://youtube.com/shorts/mc7XWnuQk1E"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Watch a Kalakar edit</span>
+                  <ArrowUpRightIcon />
+                </a>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <section className="credibility" id="about">
           <div className="site-container credibility__grid">
             <div className="credibility__intro">
