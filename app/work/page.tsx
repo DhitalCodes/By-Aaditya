@@ -80,6 +80,15 @@ const projects = [
     group: "Client Work" as const,
   },
   {
+    title: "Tejas · oplux.info",
+    category: "Client work · oplux.info",
+    description: "A short-form client video for Tejas and oplux.info.",
+    image: youtubeThumbnail("zl26roMLocU"),
+    href: "https://youtube.com/shorts/zl26roMLocU",
+    videoId: "zl26roMLocU",
+    group: "Client Work" as const,
+  },
+  {
     title: "Kalakar Video",
     category: "Kalakar · Before and after",
     description: "A before-and-after edit made for Kalakar, the captioning and clipping tool by Editing Skool.",
